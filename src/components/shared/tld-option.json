@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_tld_options",
+  "info": {
+    "displayName": "TLD Option",
+    "description": "Top-level domain option"
+  },
+  "options": {},
+  "attributes": {
+    "value": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
+

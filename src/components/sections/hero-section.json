@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_sections_hero_sections",
+  "info": {
+    "displayName": "Hero Section",
+    "description": "Main hero section with badge, heading, description, CTAs and social proof"
+  },
+  "options": {},
+  "attributes": {
+    "badge": {
+      "type": "string",
+      "required": true,
+      "default": "Professional Hosting Solutions"
+    },
+    "heading": {
+      "type": "text",
+      "required": true,
+      "default": "All in one Web hosting\nfor your business"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "Keep your website running smoothly with reliable hosting solutions. Manage domains, hosting, and applications quickly, easily & efficiently."
+    },
+    "primaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    },
+    "secondaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"]
+    },
+    "socialProof": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.social-proof"
+    }
+  }
+}
+

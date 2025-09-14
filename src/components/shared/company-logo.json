@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_company_logos",
+  "info": {
+    "displayName": "Company Logo",
+    "description": "Company logo item"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_shared_social_proofs",
+  "info": {
+    "displayName": "Social Proof",
+    "description": "Social proof with avatars and stats"
+  },
+  "options": {},
+  "attributes": {
+    "statNumber": {
+      "type": "string",
+      "required": true,
+      "default": "12k+"
+    },
+    "statLabel": {
+      "type": "string",
+      "required": true,
+      "default": "Trusted by businesses worldwide"
+    },
+    "avatars": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.avatar"
+    }
+  }
+}
+

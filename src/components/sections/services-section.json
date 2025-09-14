@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_sections_services_sections",
+  "info": {
+    "displayName": "Services Section",
+    "description": "Services overview section with cards"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true,
+      "default": "One Partner. All Your Digital Needs."
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "Explore our complete range of services tailored\nfor individuals, startups, and enterprises."
+    },
+    "services": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.service-card"
+    }
+  }
+}
+

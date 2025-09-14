@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_sections_company_logos",
+  "info": {
+    "displayName": "Company Logos",
+    "description": "Company logos section for social proof"
+  },
+  "options": {},
+  "attributes": {
+    "logos": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.company-logo"
+    }
+  }
+}
+

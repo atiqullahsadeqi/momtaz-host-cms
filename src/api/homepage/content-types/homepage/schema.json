@@ -1,0 +1,67 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "Homepage",
+    "description": "Main homepage content and sections"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroSection": {
+      "type": "component",
+      "component": "sections.hero-section",
+      "repeatable": false
+    },
+    "companyLogos": {
+      "type": "component",
+      "component": "sections.company-logos",
+      "repeatable": false
+    },
+    "domainSearch": {
+      "type": "component",
+      "component": "sections.domain-search",
+      "repeatable": false
+    },
+    "servicesSection": {
+      "type": "component",
+      "component": "sections.services-section",
+      "repeatable": false
+    },
+    "pricingSection": {
+      "type": "component",
+      "component": "sections.pricing-section",
+      "repeatable": false
+    },
+    "whyChooseUs": {
+      "type": "component",
+      "component": "sections.why-choose-us",
+      "repeatable": false
+    },
+    "googleWorkspace": {
+      "type": "component",
+      "component": "sections.google-workspace",
+      "repeatable": false
+    },
+    "testimonials": {
+      "type": "component",
+      "component": "sections.testimonials",
+      "repeatable": false
+    },
+    "enhancedCta": {
+      "type": "component",
+      "component": "sections.enhanced-cta",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.seo",
+      "repeatable": false
+    }
+  }
+}
+

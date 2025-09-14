@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_sections_enhanced_ctas",
+  "info": {
+    "displayName": "Enhanced CTA",
+    "description": "Enhanced call-to-action section with trust indicators"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true,
+      "default": "Ready to Get Started?"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "Join thousands of satisfied customers who trust Momtaz Host for their hosting needs. Get started today and experience the difference."
+    },
+    "primaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    },
+    "secondaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    },
+    "trustIndicators": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.trust-indicator"
+    },
+    "finalCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.final-cta"
+    }
+  }
+}
+

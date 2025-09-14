@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_sections_google_workspace",
+  "info": {
+    "displayName": "Google Workspace",
+    "description": "Google Workspace section with features and CTAs"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true,
+      "default": "Professional Email &\nCollaboration - Powered by\nGoogle"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "As an official Google Workspace Partner, we help you set up and manage professional business email, cloud storage, and team collaboration tools like Gmail, Drive, Docs, Meet, and more — all under your custom domain."
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": ["images"]
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.feature-item"
+    },
+    "primaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    },
+    "secondaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.button"
+    }
+  }
+}
+

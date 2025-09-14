@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_sections_domain_search",
+  "info": {
+    "displayName": "Domain Search",
+    "description": "Domain search section with TLD options and features"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true,
+      "default": "Find Your Perfect Domain"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "Search for available domains including .af domains for Afghanistan"
+    },
+    "placeholder": {
+      "type": "string",
+      "required": true,
+      "default": "Enter your domain name"
+    },
+    "tlds": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.tld-option"
+    },
+    "features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.feature-item"
+    }
+  }
+}
+

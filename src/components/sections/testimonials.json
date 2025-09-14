@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_sections_testimonials",
+  "info": {
+    "displayName": "Testimonials",
+    "description": "Customer testimonials section"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "required": true,
+      "default": "What Our Customers Say"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "Don't just take our word for it. Here's what our satisfied customers have to say about their experience with Momtaz Host."
+    },
+    "testimonials": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.testimonial"
+    },
+    "overallRating": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.overall-rating"
+    }
+  }
+}
+

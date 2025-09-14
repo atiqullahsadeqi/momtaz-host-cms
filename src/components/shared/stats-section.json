@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_stats_sections",
+  "info": {
+    "displayName": "Stats Section",
+    "description": "Statistics section with multiple stats"
+  },
+  "options": {},
+  "attributes": {
+    "stats": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.stat-item"
+    }
+  }
+}
+

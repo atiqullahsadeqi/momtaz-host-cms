@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_shared_overall_ratings",
+  "info": {
+    "displayName": "Overall Rating",
+    "description": "Overall rating display"
+  },
+  "options": {},
+  "attributes": {
+    "rating": {
+      "type": "decimal",
+      "required": true,
+      "default": 4.9
+    },
+    "maxRating": {
+      "type": "integer",
+      "required": true,
+      "default": 5
+    },
+    "reviewCount": {
+      "type": "string",
+      "required": true,
+      "default": "1,247 reviews"
+    },
+    "description": {
+      "type": "string",
+      "required": true,
+      "default": "from satisfied customers"
+    },
+    "ctaText": {
+      "type": "string",
+      "required": true,
+      "default": "Read More Reviews"
+    }
+  }
+}
+

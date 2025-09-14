@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_shared_trust_indicators",
+  "info": {
+    "displayName": "Trust Indicator",
+    "description": "Trust indicator with icon, title and description"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "icon": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
+

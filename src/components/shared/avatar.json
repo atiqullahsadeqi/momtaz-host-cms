@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_shared_avatars",
+  "info": {
+    "displayName": "Avatar",
+    "description": "User avatar component"
+  },
+  "options": {},
+  "attributes": {
+    "initials": {
+      "type": "string",
+      "required": true
+    },
+    "backgroundColor": {
+      "type": "enumeration",
+      "enum": ["primary", "secondary", "accent"],
+      "default": "primary"
+    }
+  }
+}
+
